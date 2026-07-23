@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+outputs/*
+!outputs/figures/
+!outputs/figures/.gitkeep
+data/*.csv
+*.log
+PROJECT_1_TEAM_18 (1).docx
+PROJECT_2_TEAM_18 (1).docx
